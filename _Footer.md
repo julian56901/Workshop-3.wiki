@@ -1,3 +1,9 @@
+# Integrantes
+Miguel Angel Chachati Ramirez 
+Cod: 0000232998
+Julian Francisco Martinez Carillo
+Cod: 0000220017
+
 # Índice
 
 1. [Introducción](#introducción)
