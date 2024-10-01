@@ -8,7 +8,6 @@
 # Índice
 
 1. [Introducción](#introducción)
-    - [Integrantes](#integrantes)
     - [Objetivos](#objetivos)
     - [Requisitos](#requisitos)
 
